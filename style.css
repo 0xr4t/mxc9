@@ -1,0 +1,20 @@
+body{background:#000;color:#ccc;font:14px/1.5 "Courier New",Courier,monospace;margin:0;padding:16px;padding-top:calc(16px + env(safe-area-inset-top,0px));padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+main{max-width:72ch;margin:0 auto}
+a{color:#0c0}
+a:hover,a:focus-visible{background:#f00;color:#000}
+img{display:block;max-width:100%;height:auto;margin:16px auto;image-rendering:pixelated}
+pre{font:inherit;margin:0;overflow:hidden;white-space:pre}
+.banner{color:#f00;font-weight:bold;line-height:1.1;font-size:clamp(9px,2.6vw,16px);width:max-content;margin:0 auto}
+.rule{font-size:clamp(6px,2.2vw,14px);text-align:center}
+.c{text-align:center}
+.r{color:#f00}
+hr{border:0;border-top:1px dashed #555;margin:24px 0}
+h1,h2{font-size:14px;margin:0 0 8px}
+h2{color:#fff}
+h2 a{font-weight:normal;white-space:nowrap}
+ul{margin:8px 0;padding-left:3ch;list-style:square}
+.sk{list-style:"+ ";columns:30ch 2}
+.blink{animation:b 1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.blink{animation:none}}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
